@@ -1,0 +1,146 @@
+- !<AssetImportMetadata/3bf165a9-ff68-4b03-abc6-9aa648a6f4c7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 786554b3-310c-4f3d-b64e-c61fe6c8a0c0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 786554b3-310c-4f3d-b64e-c61fe6c8a0c0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 609e8445-6008-4f32-8aef-3724b04aa7e8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/609e8445-6008-4f32-8aef-3724b04aa7e8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fb014f45-2ad3-4e3c-be03-ac5aafdda386
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    backInteractable: false
+    cardAInteractable: false
+    cardBInteractable: false
+    doneBodyText: false
+    doneGroup: false
+    doneHomeInteractable: false
+    doneTitleText: false
+    guideADescText: false
+    guideATitleText: false
+    guideBDescText: false
+    guideBTitleText: false
+    homeGroup: false
+    nextInteractable: false
+    nextUpText: false
+    panelAnchor: false
+    prepBackInteractable: false
+    prepCardInteractable: false
+    prepCountText: false
+    prepGroup: false
+    prepListText: false
+    prepStartInteractable: false
+    prepTitleText: false
+    progressText: false
+    recenterInteractable: false
+    stepBodyText: false
+    stepCounterText: false
+    stepGroup: false
+    stepHomeInteractable: false
+    stepTitleText: false
+    timerButtonText: false
+    timerGroup: false
+    timerInteractable: false
+    timerValueObject: false
+    timerValueText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - homeGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      prepGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stepGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      guideATitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      guideADescText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      guideBTitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      guideBDescText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      cardAInteractable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cardBInteractable: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      prepTitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      prepListText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      prepCountText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      prepCardInteractable: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      prepStartInteractable: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      prepBackInteractable: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      stepCounterText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      stepTitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      stepBodyText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      nextUpText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      progressText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      timerGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      timerValueText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      timerValueObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      timerButtonText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      nextInteractable: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      backInteractable: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      timerInteractable: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      recenterInteractable: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      stepHomeInteractable: !<MappingBased.AssignableType_10> 00000000-0000-0000-0000-000000000000
+      doneTitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      doneBodyText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      doneHomeInteractable: !<MappingBased.AssignableType_11> 00000000-0000-0000-0000-000000000000
+      panelAnchor: !<MappingBased.AssignableType_12> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject homeGroup
+    - // @input SceneObject prepGroup
+    - // @input SceneObject stepGroup
+    - // @input SceneObject doneGroup
+    - // @input Component.Text guideATitleText
+    - // @input Component.Text guideADescText
+    - // @input Component.Text guideBTitleText
+    - // @input Component.Text guideBDescText
+    - // @input AssignableType_1 cardAInteractable
+    - // @input AssignableType_2 cardBInteractable
+    - // @input Component.Text prepTitleText
+    - // @input Component.Text prepListText
+    - // @input Component.Text prepCountText
+    - // @input AssignableType_3 prepCardInteractable
+    - // @input AssignableType_4 prepStartInteractable
+    - // @input AssignableType_5 prepBackInteractable
+    - // @input Component.Text stepCounterText
+    - // @input Component.Text stepTitleText
+    - // @input Component.Text stepBodyText
+    - // @input Component.Text nextUpText
+    - // @input Component.Text progressText
+    - // @input SceneObject timerGroup
+    - // @input Component.Text timerValueText
+    - // @input SceneObject timerValueObject
+    - // @input Component.Text timerButtonText
+    - // @input AssignableType_6 nextInteractable
+    - // @input AssignableType_7 backInteractable
+    - // @input AssignableType_8 timerInteractable
+    - // @input AssignableType_9 recenterInteractable
+    - // @input AssignableType_10 stepHomeInteractable
+    - // @input Component.Text doneTitleText
+    - // @input Component.Text doneBodyText
+    - // @input AssignableType_11 doneHomeInteractable
+    - // @input AssignableType_12 panelAnchor
